@@ -1,73 +1,147 @@
+# 🚀 Finwise – AI-Powered Personal Finance Ecosystem
+
+> **Pay Smarter. Track Better. Invest Wisely. Stay Secure.**
+
+<img width="388" height="278" alt="Screenshot 2026-06-16 172742" src="https://github.com/user-attachments/assets/d5442941-9cd9-4e41-9ddd-2dc7dde5e588" />
 
 
-## Project info
+Finwise is an all-in-one AI-powered personal finance platform designed to simplify the way people manage their money. From making intelligent payments to tracking expenses, analyzing bank statements, detecting fraud, and receiving personalized investment recommendations, Finwise acts as your personal financial assistant.
 
-**URL**: https://lovable.dev/projects/62eea9ed-eb70-4f8f-9aae-ce3b8bdea7a2
+Built for a hackathon and currently in the **testing phase**, Finwise combines the power of Artificial Intelligence with modern fintech solutions to help users make smarter financial decisions effortlessly.
 
-## How can I edit this code?
+---
 
-There are several ways of editing your application.
+## ✨ Features
+<img width="352" height="612" alt="Screenshot 2026-06-16 172712" src="https://github.com/user-attachments/assets/94ebd074-3b8d-4f4d-9135-b658e4b8a7c6" />
 
-**Use Lovable**
+### 💳 AI Payments
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/62eea9ed-eb70-4f8f-9aae-ce3b8bdea7a2) and start prompting.
+Make payments using natural language instructions powered by AI. Simply tell Finwise what you want to pay, and the platform handles the rest securely.
 
-Changes made via Lovable will be committed automatically to this repo.
+### 📊 AI Expense Tracking
 
-**Use your preferred IDE**
+Automatically categorize and visualize expenses using intelligent transaction analysis.
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+### 📈 AI Investment Recommendations
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+Receive personalized investment suggestions based on your financial goals, spending habits, and risk profile.
 
-Follow these steps:
+### 📄 Receipt & OCR Analysis
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+Upload receipts and financial documents to extract useful information instantly using OCR technology.
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+### 🏦 Bank Statement Insights
 
-# Step 3: Install the necessary dependencies.
-npm i
+Analyze bank statements and generate summaries, spending categories, and actionable financial insights.
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
+### 🛡️ Fraud Detection
+
+Continuously monitor transactions to identify unusual activities and alert users about potential fraud.
+
+### 🔮 Predictive Budgeting
+
+Forecast future expenses and spending patterns using AI to help users plan ahead.
+
+### 🤖 AI Financial Assistant
+
+Get instant answers to finance-related questions and receive intelligent recommendations.
+
+### 📉 Smart Charts & Analytics
+
+Interactive dashboards provide a clear overview of spending, savings, investments, and financial growth.
+
+---
+
+## 🛠️ Tech Stack
+<img width="538" height="617" alt="Screenshot 2026-06-16 172726" src="https://github.com/user-attachments/assets/5999e50a-def9-439d-a815-c287cdec647b" />
+
+### Frontend
+
+* Next.js
+* React
+* Tailwind CSS
+* Recharts
+* Lucide Icons
+
+### Backend
+
+* Next.js API Routes (Node.js)
+
+### Database & Authentication
+
+* Supabase
+* PostgreSQL
+* Supabase Authentication
+* Row Level Security (RLS)
+
+### AI & Machine Learning
+
+* OpenAI APIs
+* Custom AI Models
+
+### OCR
+
+* Tesseract.js
+* Vision APIs
+
+---
+
+
+## 🏗️ Architecture
+<img width="497" height="272" alt="Screenshot 2026-06-16 172810" src="https://github.com/user-attachments/assets/9413ee31-ea60-4674-8b5b-6aa578a112c3" />
+
+User → Frontend → Backend APIs → Supabase Database
+
+```
+                             ↓
+
+                    AI & ML Services
+
+                             ↓
 ```
 
-**Edit a file directly in GitHub**
+Payments • Expense Tracking • Investments • OCR • Fraud Detection • Budget Prediction
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+---
 
-**Use GitHub Codespaces**
+## 📂 Project Status
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+🚧 **Current Status:** Testing Phase
 
-## What technologies are used for this project?
+Finwise has been fully developed as a hackathon project and is currently undergoing rigorous testing to ensure reliability, security, and performance.
 
-This project is built with:
+We are actively working towards deploying Finwise for real users very soon.
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+---
 
-## How can I deploy this project?
+## 🎯 Vision
 
-Simply open [Lovable](https://lovable.dev/projects/62eea9ed-eb70-4f8f-9aae-ce3b8bdea7a2) and click on Share -> Publish.
+Our mission is to make advanced financial tools accessible to everyone through Artificial Intelligence. Finwise aims to become a unified financial ecosystem where users can manage payments, understand spending habits, grow investments, and secure their finances—all from one intelligent platform.
 
-## Can I connect a custom domain to my Lovable project?
+---
 
-Yes, you can!
+## 🚀 Future Roadmap
 
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
+* Real-world deployment
+* UPI integration
+* Multi-bank synchronization
+* Voice-enabled finance assistant
+* Advanced portfolio management
+* Personalized financial coaching
+* Cross-platform mobile applications
 
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+---
+
+## 🤝 Contributing
+
+Contributions, suggestions, and feedback are always welcome. Feel free to open issues or submit pull requests to help improve Finwise.
+
+---
+
+## 📜 License
+
+This project is licensed under the MIT License.
+
+---
+
+### Built with ❤️ and AI to redefine personal finance.
